@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /journal/templates/
+
+Sitemap: https://discoverovanne.com/sitemap.xml
