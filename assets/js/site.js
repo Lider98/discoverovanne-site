@@ -2,7 +2,7 @@
 (function () {
   // Optional collector (e.g. a Google Apps Script web app URL). Empty = email fallback.
   var ENDPOINT = window.OVANNE_NOTIFY_ENDPOINT || "";
-  var INBOX = "hello@ovanne.com";
+  var INBOX = "contact@discoverovanne.com";
 
   var toggle = document.querySelector(".menu-toggle");
   var nav = document.getElementById("site-nav");
